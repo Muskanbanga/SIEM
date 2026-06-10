@@ -5,3 +5,4 @@ psutil==5.9.8
 python-socketio==5.11.3
 simple-websocket==1.1.0
 Pillow
+gunicorn
